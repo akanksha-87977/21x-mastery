@@ -1,0 +1,359 @@
+--------- beginning of crash
+03-08 12:02:27.927  5887  5995 E AndroidRuntime: FATAL EXCEPTION: create_react_context
+03-08 12:02:27.927  5887  5995 E AndroidRuntime: Process: com.tempproject2, PID: 5887
+03-08 12:02:27.927  5887  5995 E AndroidRuntime: java.lang.RuntimeException: Unable to load script. Make sure you're either running Metro (run 'npx react-native start') or that your bundle 'index.android.bundle' is packaged correctly for release.
+03-08 12:02:27.927  5887  5995 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.jniLoadScriptFromAssets(Native Method)
+03-08 12:02:27.927  5887  5995 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.loadScriptFromAssets(CatalystInstanceImpl.java:239)
+03-08 12:02:27.927  5887  5995 E AndroidRuntime: 	at com.facebook.react.bridge.JSBundleLoader$1.loadScript(JSBundleLoader.java:29)
+03-08 12:02:27.927  5887  5995 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.runJSBundle(CatalystInstanceImpl.java:268)
+03-08 12:02:27.927  5887  5995 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager.createReactContext(ReactInstanceManager.java:1413)
+03-08 12:02:27.927  5887  5995 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager.-$$Nest$mcreateReactContext(Unknown Source:0)
+03-08 12:02:27.927  5887  5995 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager$5.run(ReactInstanceManager.java:1111)
+03-08 12:02:27.927  5887  5995 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1012)
+03-08 12:02:40.697  6019  6055 E AndroidRuntime: FATAL EXCEPTION: create_react_context
+03-08 12:02:40.697  6019  6055 E AndroidRuntime: Process: com.tempproject2, PID: 6019
+03-08 12:02:40.697  6019  6055 E AndroidRuntime: java.lang.RuntimeException: Unable to load script. Make sure you're either running Metro (run 'npx react-native start') or that your bundle 'index.android.bundle' is packaged correctly for release.
+03-08 12:02:40.697  6019  6055 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.jniLoadScriptFromAssets(Native Method)
+03-08 12:02:40.697  6019  6055 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.loadScriptFromAssets(CatalystInstanceImpl.java:239)
+03-08 12:02:40.697  6019  6055 E AndroidRuntime: 	at com.facebook.react.bridge.JSBundleLoader$1.loadScript(JSBundleLoader.java:29)
+03-08 12:02:40.697  6019  6055 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.runJSBundle(CatalystInstanceImpl.java:268)
+03-08 12:02:40.697  6019  6055 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager.createReactContext(ReactInstanceManager.java:1413)
+03-08 12:02:40.697  6019  6055 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager.-$$Nest$mcreateReactContext(Unknown Source:0)
+03-08 12:02:40.697  6019  6055 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager$5.run(ReactInstanceManager.java:1111)
+03-08 12:02:40.697  6019  6055 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1012)
+03-08 12:03:12.209  6117  6174 E AndroidRuntime: FATAL EXCEPTION: create_react_context
+03-08 12:03:12.209  6117  6174 E AndroidRuntime: Process: com.tempproject2, PID: 6117
+03-08 12:03:12.209  6117  6174 E AndroidRuntime: java.lang.RuntimeException: Unable to load script. Make sure you're either running Metro (run 'npx react-native start') or that your bundle 'index.android.bundle' is packaged correctly for release.
+03-08 12:03:12.209  6117  6174 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.jniLoadScriptFromAssets(Native Method)
+03-08 12:03:12.209  6117  6174 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.loadScriptFromAssets(CatalystInstanceImpl.java:239)
+03-08 12:03:12.209  6117  6174 E AndroidRuntime: 	at com.facebook.react.bridge.JSBundleLoader$1.loadScript(JSBundleLoader.java:29)
+03-08 12:03:12.209  6117  6174 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.runJSBundle(CatalystInstanceImpl.java:268)
+03-08 12:03:12.209  6117  6174 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager.createReactContext(ReactInstanceManager.java:1413)
+03-08 12:03:12.209  6117  6174 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager.-$$Nest$mcreateReactContext(Unknown Source:0)
+03-08 12:03:12.209  6117  6174 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager$5.run(ReactInstanceManager.java:1111)
+03-08 12:03:12.209  6117  6174 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1012)
+03-08 12:13:51.529  6357  6396 E AndroidRuntime: FATAL EXCEPTION: create_react_context
+03-08 12:13:51.529  6357  6396 E AndroidRuntime: Process: com.tempproject2, PID: 6357
+03-08 12:13:51.529  6357  6396 E AndroidRuntime: java.lang.RuntimeException: Unable to load script. Make sure you're either running Metro (run 'npx react-native start') or that your bundle 'index.android.bundle' is packaged correctly for release.
+03-08 12:13:51.529  6357  6396 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.jniLoadScriptFromAssets(Native Method)
+03-08 12:13:51.529  6357  6396 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.loadScriptFromAssets(CatalystInstanceImpl.java:239)
+03-08 12:13:51.529  6357  6396 E AndroidRuntime: 	at com.facebook.react.bridge.JSBundleLoader$1.loadScript(JSBundleLoader.java:29)
+03-08 12:13:51.529  6357  6396 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.runJSBundle(CatalystInstanceImpl.java:268)
+03-08 12:13:51.529  6357  6396 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager.createReactContext(ReactInstanceManager.java:1413)
+03-08 12:13:51.529  6357  6396 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager.-$$Nest$mcreateReactContext(Unknown Source:0)
+03-08 12:13:51.529  6357  6396 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager$5.run(ReactInstanceManager.java:1111)
+03-08 12:13:51.529  6357  6396 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1012)
+03-08 12:13:55.417  6418  6454 E AndroidRuntime: FATAL EXCEPTION: create_react_context
+03-08 12:13:55.417  6418  6454 E AndroidRuntime: Process: com.tempproject2, PID: 6418
+03-08 12:13:55.417  6418  6454 E AndroidRuntime: java.lang.RuntimeException: Unable to load script. Make sure you're either running Metro (run 'npx react-native start') or that your bundle 'index.android.bundle' is packaged correctly for release.
+03-08 12:13:55.417  6418  6454 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.jniLoadScriptFromAssets(Native Method)
+03-08 12:13:55.417  6418  6454 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.loadScriptFromAssets(CatalystInstanceImpl.java:239)
+03-08 12:13:55.417  6418  6454 E AndroidRuntime: 	at com.facebook.react.bridge.JSBundleLoader$1.loadScript(JSBundleLoader.java:29)
+03-08 12:13:55.417  6418  6454 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.runJSBundle(CatalystInstanceImpl.java:268)
+03-08 12:13:55.417  6418  6454 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager.createReactContext(ReactInstanceManager.java:1413)
+03-08 12:13:55.417  6418  6454 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager.-$$Nest$mcreateReactContext(Unknown Source:0)
+03-08 12:13:55.417  6418  6454 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager$5.run(ReactInstanceManager.java:1111)
+03-08 12:13:55.417  6418  6454 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1012)
+03-08 12:17:34.188  6509  6553 E AndroidRuntime: FATAL EXCEPTION: create_react_context
+03-08 12:17:34.188  6509  6553 E AndroidRuntime: Process: com.tempproject2, PID: 6509
+03-08 12:17:34.188  6509  6553 E AndroidRuntime: java.lang.RuntimeException: Unable to load script. Make sure you're either running Metro (run 'npx react-native start') or that your bundle 'index.android.bundle' is packaged correctly for release.
+03-08 12:17:34.188  6509  6553 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.jniLoadScriptFromAssets(Native Method)
+03-08 12:17:34.188  6509  6553 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.loadScriptFromAssets(CatalystInstanceImpl.java:239)
+03-08 12:17:34.188  6509  6553 E AndroidRuntime: 	at com.facebook.react.bridge.JSBundleLoader$1.loadScript(JSBundleLoader.java:29)
+03-08 12:17:34.188  6509  6553 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.runJSBundle(CatalystInstanceImpl.java:268)
+03-08 12:17:34.188  6509  6553 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager.createReactContext(ReactInstanceManager.java:1413)
+03-08 12:17:34.188  6509  6553 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager.-$$Nest$mcreateReactContext(Unknown Source:0)
+03-08 12:17:34.188  6509  6553 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager$5.run(ReactInstanceManager.java:1111)
+03-08 12:17:34.188  6509  6553 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1012)
+03-08 12:17:38.886  6587  6623 E AndroidRuntime: FATAL EXCEPTION: create_react_context
+03-08 12:17:38.886  6587  6623 E AndroidRuntime: Process: com.tempproject2, PID: 6587
+03-08 12:17:38.886  6587  6623 E AndroidRuntime: java.lang.RuntimeException: Unable to load script. Make sure you're either running Metro (run 'npx react-native start') or that your bundle 'index.android.bundle' is packaged correctly for release.
+03-08 12:17:38.886  6587  6623 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.jniLoadScriptFromAssets(Native Method)
+03-08 12:17:38.886  6587  6623 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.loadScriptFromAssets(CatalystInstanceImpl.java:239)
+03-08 12:17:38.886  6587  6623 E AndroidRuntime: 	at com.facebook.react.bridge.JSBundleLoader$1.loadScript(JSBundleLoader.java:29)
+03-08 12:17:38.886  6587  6623 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.runJSBundle(CatalystInstanceImpl.java:268)
+03-08 12:17:38.886  6587  6623 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager.createReactContext(ReactInstanceManager.java:1413)
+03-08 12:17:38.886  6587  6623 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager.-$$Nest$mcreateReactContext(Unknown Source:0)
+03-08 12:17:38.886  6587  6623 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager$5.run(ReactInstanceManager.java:1111)
+03-08 12:17:38.886  6587  6623 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1012)
+03-08 12:21:24.402  6727  6763 E AndroidRuntime: FATAL EXCEPTION: create_react_context
+03-08 12:21:24.402  6727  6763 E AndroidRuntime: Process: com.tempproject2, PID: 6727
+03-08 12:21:24.402  6727  6763 E AndroidRuntime: java.lang.RuntimeException: Unable to load script. Make sure you're either running Metro (run 'npx react-native start') or that your bundle 'index.android.bundle' is packaged correctly for release.
+03-08 12:21:24.402  6727  6763 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.jniLoadScriptFromAssets(Native Method)
+03-08 12:21:24.402  6727  6763 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.loadScriptFromAssets(CatalystInstanceImpl.java:239)
+03-08 12:21:24.402  6727  6763 E AndroidRuntime: 	at com.facebook.react.bridge.JSBundleLoader$1.loadScript(JSBundleLoader.java:29)
+03-08 12:21:24.402  6727  6763 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.runJSBundle(CatalystInstanceImpl.java:268)
+03-08 12:21:24.402  6727  6763 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager.createReactContext(ReactInstanceManager.java:1413)
+03-08 12:21:24.402  6727  6763 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager.-$$Nest$mcreateReactContext(Unknown Source:0)
+03-08 12:21:24.402  6727  6763 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager$5.run(ReactInstanceManager.java:1111)
+03-08 12:21:24.402  6727  6763 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1012)
+03-08 12:40:20.097  7119  7158 E AndroidRuntime: FATAL EXCEPTION: create_react_context
+03-08 12:40:20.097  7119  7158 E AndroidRuntime: Process: com.tempproject2, PID: 7119
+03-08 12:40:20.097  7119  7158 E AndroidRuntime: java.lang.RuntimeException: Unable to load script. Make sure you're either running Metro (run 'npx react-native start') or that your bundle 'index.android.bundle' is packaged correctly for release.
+03-08 12:40:20.097  7119  7158 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.jniLoadScriptFromAssets(Native Method)
+03-08 12:40:20.097  7119  7158 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.loadScriptFromAssets(CatalystInstanceImpl.java:239)
+03-08 12:40:20.097  7119  7158 E AndroidRuntime: 	at com.facebook.react.bridge.JSBundleLoader$1.loadScript(JSBundleLoader.java:29)
+03-08 12:40:20.097  7119  7158 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.runJSBundle(CatalystInstanceImpl.java:268)
+03-08 12:40:20.097  7119  7158 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager.createReactContext(ReactInstanceManager.java:1413)
+03-08 12:40:20.097  7119  7158 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager.-$$Nest$mcreateReactContext(Unknown Source:0)
+03-08 12:40:20.097  7119  7158 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager$5.run(ReactInstanceManager.java:1111)
+03-08 12:40:20.097  7119  7158 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1012)
+03-08 12:40:57.092  7180  7219 E AndroidRuntime: FATAL EXCEPTION: create_react_context
+03-08 12:40:57.092  7180  7219 E AndroidRuntime: Process: com.tempproject2, PID: 7180
+03-08 12:40:57.092  7180  7219 E AndroidRuntime: java.lang.RuntimeException: Unable to load script. Make sure you're either running Metro (run 'npx react-native start') or that your bundle 'index.android.bundle' is packaged correctly for release.
+03-08 12:40:57.092  7180  7219 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.jniLoadScriptFromAssets(Native Method)
+03-08 12:40:57.092  7180  7219 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.loadScriptFromAssets(CatalystInstanceImpl.java:239)
+03-08 12:40:57.092  7180  7219 E AndroidRuntime: 	at com.facebook.react.bridge.JSBundleLoader$1.loadScript(JSBundleLoader.java:29)
+03-08 12:40:57.092  7180  7219 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.runJSBundle(CatalystInstanceImpl.java:268)
+03-08 12:40:57.092  7180  7219 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager.createReactContext(ReactInstanceManager.java:1413)
+03-08 12:40:57.092  7180  7219 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager.-$$Nest$mcreateReactContext(Unknown Source:0)
+03-08 12:40:57.092  7180  7219 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager$5.run(ReactInstanceManager.java:1111)
+03-08 12:40:57.092  7180  7219 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1012)
+03-08 12:41:39.545  7258  7297 E AndroidRuntime: FATAL EXCEPTION: create_react_context
+03-08 12:41:39.545  7258  7297 E AndroidRuntime: Process: com.tempproject2, PID: 7258
+03-08 12:41:39.545  7258  7297 E AndroidRuntime: java.lang.RuntimeException: Unable to load script. Make sure you're either running Metro (run 'npx react-native start') or that your bundle 'index.android.bundle' is packaged correctly for release.
+03-08 12:41:39.545  7258  7297 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.jniLoadScriptFromAssets(Native Method)
+03-08 12:41:39.545  7258  7297 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.loadScriptFromAssets(CatalystInstanceImpl.java:239)
+03-08 12:41:39.545  7258  7297 E AndroidRuntime: 	at com.facebook.react.bridge.JSBundleLoader$1.loadScript(JSBundleLoader.java:29)
+03-08 12:41:39.545  7258  7297 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.runJSBundle(CatalystInstanceImpl.java:268)
+03-08 12:41:39.545  7258  7297 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager.createReactContext(ReactInstanceManager.java:1413)
+03-08 12:41:39.545  7258  7297 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager.-$$Nest$mcreateReactContext(Unknown Source:0)
+03-08 12:41:39.545  7258  7297 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager$5.run(ReactInstanceManager.java:1111)
+03-08 12:41:39.545  7258  7297 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1012)
+03-08 12:55:39.492  7375  7415 E AndroidRuntime: FATAL EXCEPTION: create_react_context
+03-08 12:55:39.492  7375  7415 E AndroidRuntime: Process: com.tempproject2, PID: 7375
+03-08 12:55:39.492  7375  7415 E AndroidRuntime: java.lang.RuntimeException: Unable to load script. Make sure you're either running Metro (run 'npx react-native start') or that your bundle 'index.android.bundle' is packaged correctly for release.
+03-08 12:55:39.492  7375  7415 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.jniLoadScriptFromAssets(Native Method)
+03-08 12:55:39.492  7375  7415 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.loadScriptFromAssets(CatalystInstanceImpl.java:239)
+03-08 12:55:39.492  7375  7415 E AndroidRuntime: 	at com.facebook.react.bridge.JSBundleLoader$1.loadScript(JSBundleLoader.java:29)
+03-08 12:55:39.492  7375  7415 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.runJSBundle(CatalystInstanceImpl.java:268)
+03-08 12:55:39.492  7375  7415 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager.createReactContext(ReactInstanceManager.java:1413)
+03-08 12:55:39.492  7375  7415 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager.-$$Nest$mcreateReactContext(Unknown Source:0)
+03-08 12:55:39.492  7375  7415 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager$5.run(ReactInstanceManager.java:1111)
+03-08 12:55:39.492  7375  7415 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1012)
+03-08 12:55:44.137  7437  7474 E AndroidRuntime: FATAL EXCEPTION: create_react_context
+03-08 12:55:44.137  7437  7474 E AndroidRuntime: Process: com.tempproject2, PID: 7437
+03-08 12:55:44.137  7437  7474 E AndroidRuntime: java.lang.RuntimeException: Unable to load script. Make sure you're either running Metro (run 'npx react-native start') or that your bundle 'index.android.bundle' is packaged correctly for release.
+03-08 12:55:44.137  7437  7474 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.jniLoadScriptFromAssets(Native Method)
+03-08 12:55:44.137  7437  7474 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.loadScriptFromAssets(CatalystInstanceImpl.java:239)
+03-08 12:55:44.137  7437  7474 E AndroidRuntime: 	at com.facebook.react.bridge.JSBundleLoader$1.loadScript(JSBundleLoader.java:29)
+03-08 12:55:44.137  7437  7474 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.runJSBundle(CatalystInstanceImpl.java:268)
+03-08 12:55:44.137  7437  7474 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager.createReactContext(ReactInstanceManager.java:1413)
+03-08 12:55:44.137  7437  7474 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager.-$$Nest$mcreateReactContext(Unknown Source:0)
+03-08 12:55:44.137  7437  7474 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager$5.run(ReactInstanceManager.java:1111)
+03-08 12:55:44.137  7437  7474 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1012)
+03-08 12:58:24.865  7636  7698 E AndroidRuntime: FATAL EXCEPTION: create_react_context
+03-08 12:58:24.865  7636  7698 E AndroidRuntime: Process: com.tempproject2, PID: 7636
+03-08 12:58:24.865  7636  7698 E AndroidRuntime: java.lang.RuntimeException: Unable to load script. Make sure you're either running Metro (run 'npx react-native start') or that your bundle 'index.android.bundle' is packaged correctly for release.
+03-08 12:58:24.865  7636  7698 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.jniLoadScriptFromAssets(Native Method)
+03-08 12:58:24.865  7636  7698 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.loadScriptFromAssets(CatalystInstanceImpl.java:239)
+03-08 12:58:24.865  7636  7698 E AndroidRuntime: 	at com.facebook.react.bridge.JSBundleLoader$1.loadScript(JSBundleLoader.java:29)
+03-08 12:58:24.865  7636  7698 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.runJSBundle(CatalystInstanceImpl.java:268)
+03-08 12:58:24.865  7636  7698 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager.createReactContext(ReactInstanceManager.java:1413)
+03-08 12:58:24.865  7636  7698 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager.-$$Nest$mcreateReactContext(Unknown Source:0)
+03-08 12:58:24.865  7636  7698 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager$5.run(ReactInstanceManager.java:1111)
+03-08 12:58:24.865  7636  7698 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1012)
+03-08 12:58:51.645  7755  7794 E AndroidRuntime: FATAL EXCEPTION: create_react_context
+03-08 12:58:51.645  7755  7794 E AndroidRuntime: Process: com.tempproject2, PID: 7755
+03-08 12:58:51.645  7755  7794 E AndroidRuntime: java.lang.RuntimeException: Unable to load script. Make sure you're either running Metro (run 'npx react-native start') or that your bundle 'index.android.bundle' is packaged correctly for release.
+03-08 12:58:51.645  7755  7794 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.jniLoadScriptFromAssets(Native Method)
+03-08 12:58:51.645  7755  7794 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.loadScriptFromAssets(CatalystInstanceImpl.java:239)
+03-08 12:58:51.645  7755  7794 E AndroidRuntime: 	at com.facebook.react.bridge.JSBundleLoader$1.loadScript(JSBundleLoader.java:29)
+03-08 12:58:51.645  7755  7794 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.runJSBundle(CatalystInstanceImpl.java:268)
+03-08 12:58:51.645  7755  7794 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager.createReactContext(ReactInstanceManager.java:1413)
+03-08 12:58:51.645  7755  7794 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager.-$$Nest$mcreateReactContext(Unknown Source:0)
+03-08 12:58:51.645  7755  7794 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager$5.run(ReactInstanceManager.java:1111)
+03-08 12:58:51.645  7755  7794 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1012)
+03-08 13:00:14.503  7925  7962 E AndroidRuntime: FATAL EXCEPTION: create_react_context
+03-08 13:00:14.503  7925  7962 E AndroidRuntime: Process: com.tempproject2, PID: 7925
+03-08 13:00:14.503  7925  7962 E AndroidRuntime: java.lang.RuntimeException: Unable to load script. Make sure you're either running Metro (run 'npx react-native start') or that your bundle 'index.android.bundle' is packaged correctly for release.
+03-08 13:00:14.503  7925  7962 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.jniLoadScriptFromAssets(Native Method)
+03-08 13:00:14.503  7925  7962 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.loadScriptFromAssets(CatalystInstanceImpl.java:239)
+03-08 13:00:14.503  7925  7962 E AndroidRuntime: 	at com.facebook.react.bridge.JSBundleLoader$1.loadScript(JSBundleLoader.java:29)
+03-08 13:00:14.503  7925  7962 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.runJSBundle(CatalystInstanceImpl.java:268)
+03-08 13:00:14.503  7925  7962 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager.createReactContext(ReactInstanceManager.java:1413)
+03-08 13:00:14.503  7925  7962 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager.-$$Nest$mcreateReactContext(Unknown Source:0)
+03-08 13:00:14.503  7925  7962 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager$5.run(ReactInstanceManager.java:1111)
+03-08 13:00:14.503  7925  7962 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1012)
+03-08 13:11:48.187  8596  8655 E AndroidRuntime: FATAL EXCEPTION: create_react_context
+03-08 13:11:48.187  8596  8655 E AndroidRuntime: Process: com.tempproject2, PID: 8596
+03-08 13:11:48.187  8596  8655 E AndroidRuntime: java.lang.RuntimeException: Unable to load script. Make sure you're either running Metro (run 'npx react-native start') or that your bundle 'index.android.bundle' is packaged correctly for release.
+03-08 13:11:48.187  8596  8655 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.jniLoadScriptFromAssets(Native Method)
+03-08 13:11:48.187  8596  8655 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.loadScriptFromAssets(CatalystInstanceImpl.java:239)
+03-08 13:11:48.187  8596  8655 E AndroidRuntime: 	at com.facebook.react.bridge.JSBundleLoader$1.loadScript(JSBundleLoader.java:29)
+03-08 13:11:48.187  8596  8655 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.runJSBundle(CatalystInstanceImpl.java:268)
+03-08 13:11:48.187  8596  8655 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager.createReactContext(ReactInstanceManager.java:1413)
+03-08 13:11:48.187  8596  8655 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager.-$$Nest$mcreateReactContext(Unknown Source:0)
+03-08 13:11:48.187  8596  8655 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager$5.run(ReactInstanceManager.java:1111)
+03-08 13:11:48.187  8596  8655 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1012)
+03-08 18:23:48.801  9504  9541 E AndroidRuntime: FATAL EXCEPTION: create_react_context
+03-08 18:23:48.801  9504  9541 E AndroidRuntime: Process: com.tempproject2, PID: 9504
+03-08 18:23:48.801  9504  9541 E AndroidRuntime: java.lang.RuntimeException: Unable to load script. Make sure you're either running Metro (run 'npx react-native start') or that your bundle 'index.android.bundle' is packaged correctly for release.
+03-08 18:23:48.801  9504  9541 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.jniLoadScriptFromAssets(Native Method)
+03-08 18:23:48.801  9504  9541 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.loadScriptFromAssets(CatalystInstanceImpl.java:239)
+03-08 18:23:48.801  9504  9541 E AndroidRuntime: 	at com.facebook.react.bridge.JSBundleLoader$1.loadScript(JSBundleLoader.java:29)
+03-08 18:23:48.801  9504  9541 E AndroidRuntime: 	at com.facebook.react.bridge.CatalystInstanceImpl.runJSBundle(CatalystInstanceImpl.java:268)
+03-08 18:23:48.801  9504  9541 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager.createReactContext(ReactInstanceManager.java:1413)
+03-08 18:23:48.801  9504  9541 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager.-$$Nest$mcreateReactContext(Unknown Source:0)
+03-08 18:23:48.801  9504  9541 E AndroidRuntime: 	at com.facebook.react.ReactInstanceManager$5.run(ReactInstanceManager.java:1111)
+03-08 18:23:48.801  9504  9541 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1012)
+03-08 18:23:56.092  9562  9595 E AndroidRuntime: FATAL EXCEPTION: mqt_native_modules
+03-08 18:23:56.092  9562  9595 E AndroidRuntime: Process: com.yourcompany.mastery, PID: 9562
+03-08 18:23:56.092  9562  9595 E AndroidRuntime: com.facebook.react.common.JavascriptException: Error: No Firebase App '[DEFAULT]' has been created - call firebase.initializeApp(), js engine: hermes, stack:
+03-08 18:23:56.092  9562  9595 E AndroidRuntime: getApp@1:1008025
+03-08 18:23:56.092  9562  9595 E AndroidRuntime: firebaseModuleWithApp@1:1010856
+03-08 18:23:56.092  9562  9595 E AndroidRuntime: FirebaseService@1:971772
+03-08 18:23:56.092  9562  9595 E AndroidRuntime: anonymous@1:971357
+03-08 18:23:56.092  9562  9595 E AndroidRuntime: loadModuleImplementation@1:53708
+03-08 18:23:56.092  9562  9595 E AndroidRuntime: guardedLoadModule@1:53263
+03-08 18:23:56.092  9562  9595 E AndroidRuntime: metroRequire@1:52891
+03-08 18:23:56.092  9562  9595 E AndroidRuntime: anonymous@1:931160
+03-08 18:23:56.092  9562  9595 E AndroidRuntime: loadModuleImplementation@1:53708
+03-08 18:23:56.092  9562  9595 E AndroidRuntime: guardedLoadModule@1:53263
+03-08 18:23:56.092  9562  9595 E AndroidRuntime: metroRequire@1:52891
+03-08 18:23:56.092  9562  9595 E AndroidRuntime: anonymous@1:602336
+03-08 18:23:56.092  9562  9595 E AndroidRuntime: loadModuleImplementation@1:53708
+03-08 18:23:56.092  9562  9595 E AndroidRuntime: guardedLoadModule@1:53263
+03-08 18:23:56.092  9562  9595 E AndroidRuntime: metroRequire@1:52891
+03-08 18:23:56.092  9562  9595 E AndroidRuntime: anonymous@1:601323
+03-08 18:23:56.092  9562  9595 E AndroidRuntime: loadModuleImplementation@1:53708
+03-08 18:23:56.092  9562  9595 E AndroidRuntime: guardedLoadModule@1:53263
+03-08 18:23:56.092  9562  9595 E AndroidRuntime: metroRequire@1:52891
+03-08 18:23:56.092  9562  9595 E AndroidRuntime: anonymous@1:60088
+03-08 18:23:56.092  9562  9595 E AndroidRuntime: loadModuleImplementation@1:53708
+03-08 18:23:56.092  9562  9595 E AndroidRuntime: guardedLoadModule@1:53220
+03-08 18:23:56.092  9562  9595 E AndroidRuntime: metroRequire@1:52891
+03-08 18:23:56.092  9562  9595 E AndroidRuntime: global@1:52447
+03-08 18:23:56.092  9562  9595 E AndroidRuntime: 
+03-08 18:23:56.092  9562  9595 E AndroidRuntime: 	at com.facebook.react.modules.core.ExceptionsManagerModule.reportException(ExceptionsManagerModule.java:65)
+03-08 18:23:56.092  9562  9595 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+03-08 18:23:56.092  9562  9595 E AndroidRuntime: 	at com.facebook.react.bridge.JavaMethodWrapper.invoke(JavaMethodWrapper.java:372)
+03-08 18:23:56.092  9562  9595 E AndroidRuntime: 	at com.facebook.react.bridge.JavaModuleWrapper.invoke(JavaModuleWrapper.java:188)
+03-08 18:23:56.092  9562  9595 E AndroidRuntime: 	at com.facebook.jni.NativeRunnable.run(Native Method)
+03-08 18:23:56.092  9562  9595 E AndroidRuntime: 	at android.os.Handler.handleCallback(Handler.java:959)
+03-08 18:23:56.092  9562  9595 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+03-08 18:23:56.092  9562  9595 E AndroidRuntime: 	at com.facebook.react.bridge.queue.MessageQueueThreadHandler.dispatchMessage(MessageQueueThreadHandler.java:27)
+03-08 18:23:56.092  9562  9595 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:232)
+03-08 18:23:56.092  9562  9595 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:317)
+03-08 18:23:56.092  9562  9595 E AndroidRuntime: 	at com.facebook.react.bridge.queue.MessageQueueThreadImpl$4.run(MessageQueueThreadImpl.java:228)
+03-08 18:23:56.092  9562  9595 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1012)
+03-08 18:24:05.434  9614  9650 E AndroidRuntime: FATAL EXCEPTION: mqt_native_modules
+03-08 18:24:05.434  9614  9650 E AndroidRuntime: Process: com.yourcompany.mastery, PID: 9614
+03-08 18:24:05.434  9614  9650 E AndroidRuntime: com.facebook.react.common.JavascriptException: Error: No Firebase App '[DEFAULT]' has been created - call firebase.initializeApp(), js engine: hermes, stack:
+03-08 18:24:05.434  9614  9650 E AndroidRuntime: getApp@1:1008025
+03-08 18:24:05.434  9614  9650 E AndroidRuntime: firebaseModuleWithApp@1:1010856
+03-08 18:24:05.434  9614  9650 E AndroidRuntime: FirebaseService@1:971772
+03-08 18:24:05.434  9614  9650 E AndroidRuntime: anonymous@1:971357
+03-08 18:24:05.434  9614  9650 E AndroidRuntime: loadModuleImplementation@1:53708
+03-08 18:24:05.434  9614  9650 E AndroidRuntime: guardedLoadModule@1:53263
+03-08 18:24:05.434  9614  9650 E AndroidRuntime: metroRequire@1:52891
+03-08 18:24:05.434  9614  9650 E AndroidRuntime: anonymous@1:931160
+03-08 18:24:05.434  9614  9650 E AndroidRuntime: loadModuleImplementation@1:53708
+03-08 18:24:05.434  9614  9650 E AndroidRuntime: guardedLoadModule@1:53263
+03-08 18:24:05.434  9614  9650 E AndroidRuntime: metroRequire@1:52891
+03-08 18:24:05.434  9614  9650 E AndroidRuntime: anonymous@1:602336
+03-08 18:24:05.434  9614  9650 E AndroidRuntime: loadModuleImplementation@1:53708
+03-08 18:24:05.434  9614  9650 E AndroidRuntime: guardedLoadModule@1:53263
+03-08 18:24:05.434  9614  9650 E AndroidRuntime: metroRequire@1:52891
+03-08 18:24:05.434  9614  9650 E AndroidRuntime: anonymous@1:601323
+03-08 18:24:05.434  9614  9650 E AndroidRuntime: loadModuleImplementation@1:53708
+03-08 18:24:05.434  9614  9650 E AndroidRuntime: guardedLoadModule@1:53263
+03-08 18:24:05.434  9614  9650 E AndroidRuntime: metroRequire@1:52891
+03-08 18:24:05.434  9614  9650 E AndroidRuntime: anonymous@1:60088
+03-08 18:24:05.434  9614  9650 E AndroidRuntime: loadModuleImplementation@1:53708
+03-08 18:24:05.434  9614  9650 E AndroidRuntime: guardedLoadModule@1:53220
+03-08 18:24:05.434  9614  9650 E AndroidRuntime: metroRequire@1:52891
+03-08 18:24:05.434  9614  9650 E AndroidRuntime: global@1:52447
+03-08 18:24:05.434  9614  9650 E AndroidRuntime: 
+03-08 18:24:05.434  9614  9650 E AndroidRuntime: 	at com.facebook.react.modules.core.ExceptionsManagerModule.reportException(ExceptionsManagerModule.java:65)
+03-08 18:24:05.434  9614  9650 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+03-08 18:24:05.434  9614  9650 E AndroidRuntime: 	at com.facebook.react.bridge.JavaMethodWrapper.invoke(JavaMethodWrapper.java:372)
+03-08 18:24:05.434  9614  9650 E AndroidRuntime: 	at com.facebook.react.bridge.JavaModuleWrapper.invoke(JavaModuleWrapper.java:188)
+03-08 18:24:05.434  9614  9650 E AndroidRuntime: 	at com.facebook.jni.NativeRunnable.run(Native Method)
+03-08 18:24:05.434  9614  9650 E AndroidRuntime: 	at android.os.Handler.handleCallback(Handler.java:959)
+03-08 18:24:05.434  9614  9650 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+03-08 18:24:05.434  9614  9650 E AndroidRuntime: 	at com.facebook.react.bridge.queue.MessageQueueThreadHandler.dispatchMessage(MessageQueueThreadHandler.java:27)
+03-08 18:24:05.434  9614  9650 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:232)
+03-08 18:24:05.434  9614  9650 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:317)
+03-08 18:24:05.434  9614  9650 E AndroidRuntime: 	at com.facebook.react.bridge.queue.MessageQueueThreadImpl$4.run(MessageQueueThreadImpl.java:228)
+03-08 18:24:05.434  9614  9650 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1012)
+03-08 18:40:26.118  9877  9911 E AndroidRuntime: FATAL EXCEPTION: mqt_native_modules
+03-08 18:40:26.118  9877  9911 E AndroidRuntime: Process: com.yourcompany.mastery, PID: 9877
+03-08 18:40:26.118  9877  9911 E AndroidRuntime: com.facebook.react.common.JavascriptException: Error: No Firebase App '[DEFAULT]' has been created - call firebase.initializeApp(), js engine: hermes, stack:
+03-08 18:40:26.118  9877  9911 E AndroidRuntime: getApp@1:1008025
+03-08 18:40:26.118  9877  9911 E AndroidRuntime: firebaseModuleWithApp@1:1010856
+03-08 18:40:26.118  9877  9911 E AndroidRuntime: FirebaseService@1:971772
+03-08 18:40:26.118  9877  9911 E AndroidRuntime: anonymous@1:971357
+03-08 18:40:26.118  9877  9911 E AndroidRuntime: loadModuleImplementation@1:53708
+03-08 18:40:26.118  9877  9911 E AndroidRuntime: guardedLoadModule@1:53263
+03-08 18:40:26.118  9877  9911 E AndroidRuntime: metroRequire@1:52891
+03-08 18:40:26.118  9877  9911 E AndroidRuntime: anonymous@1:931160
+03-08 18:40:26.118  9877  9911 E AndroidRuntime: loadModuleImplementation@1:53708
+03-08 18:40:26.118  9877  9911 E AndroidRuntime: guardedLoadModule@1:53263
+03-08 18:40:26.118  9877  9911 E AndroidRuntime: metroRequire@1:52891
+03-08 18:40:26.118  9877  9911 E AndroidRuntime: anonymous@1:602336
+03-08 18:40:26.118  9877  9911 E AndroidRuntime: loadModuleImplementation@1:53708
+03-08 18:40:26.118  9877  9911 E AndroidRuntime: guardedLoadModule@1:53263
+03-08 18:40:26.118  9877  9911 E AndroidRuntime: metroRequire@1:52891
+03-08 18:40:26.118  9877  9911 E AndroidRuntime: anonymous@1:601323
+03-08 18:40:26.118  9877  9911 E AndroidRuntime: loadModuleImplementation@1:53708
+03-08 18:40:26.118  9877  9911 E AndroidRuntime: guardedLoadModule@1:53263
+03-08 18:40:26.118  9877  9911 E AndroidRuntime: metroRequire@1:52891
+03-08 18:40:26.118  9877  9911 E AndroidRuntime: anonymous@1:60088
+03-08 18:40:26.118  9877  9911 E AndroidRuntime: loadModuleImplementation@1:53708
+03-08 18:40:26.118  9877  9911 E AndroidRuntime: guardedLoadModule@1:53220
+03-08 18:40:26.118  9877  9911 E AndroidRuntime: metroRequire@1:52891
+03-08 18:40:26.118  9877  9911 E AndroidRuntime: global@1:52447
+03-08 18:40:26.118  9877  9911 E AndroidRuntime: 
+03-08 18:40:26.118  9877  9911 E AndroidRuntime: 	at com.facebook.react.modules.core.ExceptionsManagerModule.reportException(ExceptionsManagerModule.java:65)
+03-08 18:40:26.118  9877  9911 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+03-08 18:40:26.118  9877  9911 E AndroidRuntime: 	at com.facebook.react.bridge.JavaMethodWrapper.invoke(JavaMethodWrapper.java:372)
+03-08 18:40:26.118  9877  9911 E AndroidRuntime: 	at com.facebook.react.bridge.JavaModuleWrapper.invoke(JavaModuleWrapper.java:188)
+03-08 18:40:26.118  9877  9911 E AndroidRuntime: 	at com.facebook.jni.NativeRunnable.run(Native Method)
+03-08 18:40:26.118  9877  9911 E AndroidRuntime: 	at android.os.Handler.handleCallback(Handler.java:959)
+03-08 18:40:26.118  9877  9911 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+03-08 18:40:26.118  9877  9911 E AndroidRuntime: 	at com.facebook.react.bridge.queue.MessageQueueThreadHandler.dispatchMessage(MessageQueueThreadHandler.java:27)
+03-08 18:40:26.118  9877  9911 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:232)
+03-08 18:40:26.118  9877  9911 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:317)
+03-08 18:40:26.118  9877  9911 E AndroidRuntime: 	at com.facebook.react.bridge.queue.MessageQueueThreadImpl$4.run(MessageQueueThreadImpl.java:228)
+03-08 18:40:26.118  9877  9911 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1012)
+03-08 18:40:57.913  9939  9964 E AndroidRuntime: FATAL EXCEPTION: mqt_native_modules
+03-08 18:40:57.913  9939  9964 E AndroidRuntime: Process: com.yourcompany.mastery, PID: 9939
+03-08 18:40:57.913  9939  9964 E AndroidRuntime: com.facebook.react.common.JavascriptException: Error: No Firebase App '[DEFAULT]' has been created - call firebase.initializeApp(), js engine: hermes, stack:
+03-08 18:40:57.913  9939  9964 E AndroidRuntime: getApp@1:1008025
+03-08 18:40:57.913  9939  9964 E AndroidRuntime: firebaseModuleWithApp@1:1010856
+03-08 18:40:57.913  9939  9964 E AndroidRuntime: FirebaseService@1:971772
+03-08 18:40:57.913  9939  9964 E AndroidRuntime: anonymous@1:971357
+03-08 18:40:57.913  9939  9964 E AndroidRuntime: loadModuleImplementation@1:53708
+03-08 18:40:57.913  9939  9964 E AndroidRuntime: guardedLoadModule@1:53263
+03-08 18:40:57.913  9939  9964 E AndroidRuntime: metroRequire@1:52891
+03-08 18:40:57.913  9939  9964 E AndroidRuntime: anonymous@1:931160
+03-08 18:40:57.913  9939  9964 E AndroidRuntime: loadModuleImplementation@1:53708
+03-08 18:40:57.913  9939  9964 E AndroidRuntime: guardedLoadModule@1:53263
+03-08 18:40:57.913  9939  9964 E AndroidRuntime: metroRequire@1:52891
+03-08 18:40:57.913  9939  9964 E AndroidRuntime: anonymous@1:602336
+03-08 18:40:57.913  9939  9964 E AndroidRuntime: loadModuleImplementation@1:53708
+03-08 18:40:57.913  9939  9964 E AndroidRuntime: guardedLoadModule@1:53263
+03-08 18:40:57.913  9939  9964 E AndroidRuntime: metroRequire@1:52891
+03-08 18:40:57.913  9939  9964 E AndroidRuntime: anonymous@1:601323
+03-08 18:40:57.913  9939  9964 E AndroidRuntime: loadModuleImplementation@1:53708
+03-08 18:40:57.913  9939  9964 E AndroidRuntime: guardedLoadModule@1:53263
+03-08 18:40:57.913  9939  9964 E AndroidRuntime: metroRequire@1:52891
+03-08 18:40:57.913  9939  9964 E AndroidRuntime: anonymous@1:60088
+03-08 18:40:57.913  9939  9964 E AndroidRuntime: loadModuleImplementation@1:53708
+03-08 18:40:57.913  9939  9964 E AndroidRuntime: guardedLoadModule@1:53220
+03-08 18:40:57.913  9939  9964 E AndroidRuntime: metroRequire@1:52891
+03-08 18:40:57.913  9939  9964 E AndroidRuntime: global@1:52447
+03-08 18:40:57.913  9939  9964 E AndroidRuntime: 
+03-08 18:40:57.913  9939  9964 E AndroidRuntime: 	at com.facebook.react.modules.core.ExceptionsManagerModule.reportException(ExceptionsManagerModule.java:65)
+03-08 18:40:57.913  9939  9964 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+03-08 18:40:57.913  9939  9964 E AndroidRuntime: 	at com.facebook.react.bridge.JavaMethodWrapper.invoke(JavaMethodWrapper.java:372)
+03-08 18:40:57.913  9939  9964 E AndroidRuntime: 	at com.facebook.react.bridge.JavaModuleWrapper.invoke(JavaModuleWrapper.java:188)
+03-08 18:40:57.913  9939  9964 E AndroidRuntime: 	at com.facebook.jni.NativeRunnable.run(Native Method)
+03-08 18:40:57.913  9939  9964 E AndroidRuntime: 	at android.os.Handler.handleCallback(Handler.java:959)
+03-08 18:40:57.913  9939  9964 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+03-08 18:40:57.913  9939  9964 E AndroidRuntime: 	at com.facebook.react.bridge.queue.MessageQueueThreadHandler.dispatchMessage(MessageQueueThreadHandler.java:27)
+03-08 18:40:57.913  9939  9964 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:232)
+03-08 18:40:57.913  9939  9964 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:317)
+03-08 18:40:57.913  9939  9964 E AndroidRuntime: 	at com.facebook.react.bridge.queue.MessageQueueThreadImpl$4.run(MessageQueueThreadImpl.java:228)
+03-08 18:40:57.913  9939  9964 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1012)
